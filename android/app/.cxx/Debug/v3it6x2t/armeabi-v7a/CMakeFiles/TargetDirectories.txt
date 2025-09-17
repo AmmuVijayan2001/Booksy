@@ -1,0 +1,2 @@
+E:/internship/BookReading/Booksy/android/app/.cxx/Debug/v3it6x2t/armeabi-v7a/CMakeFiles/edit_cache.dir
+E:/internship/BookReading/Booksy/android/app/.cxx/Debug/v3it6x2t/armeabi-v7a/CMakeFiles/rebuild_cache.dir

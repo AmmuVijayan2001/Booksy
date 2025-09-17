@@ -1,0 +1,2 @@
+E:/internship/BookReading/tabbar_exmple/android/app/.cxx/Debug/415k4j4a/armeabi-v7a/CMakeFiles/edit_cache.dir
+E:/internship/BookReading/tabbar_exmple/android/app/.cxx/Debug/415k4j4a/armeabi-v7a/CMakeFiles/rebuild_cache.dir
